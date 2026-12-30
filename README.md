@@ -2,7 +2,8 @@
 
 Connects a first-generation Chromecast (model H2G2-42) to your Wi-Fi from a Mac, without the Google Home app.
 
-Illustrated guide and answers to common questions: [English](https://fernandojardim.com/projects/chromecast-wifi-setup-mac) | [Português](https://fernandojardim.com/pt/projetos/chromecast-wifi-setup-mac)
+- Full guide: [How to set up a 1st-gen Chromecast without Google Home](https://fernandojardim.com/projects/chromecast-wifi-setup-mac)
+- Guia em português: [Como configurar um Chromecast de 1.ª geração sem o Google Home](https://fernandojardim.com/pt/projetos/chromecast-wifi-setup-mac)
 
 There are two files that you double-click. There is nothing to install: they use only tools included with macOS.
 
